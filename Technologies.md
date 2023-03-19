@@ -1,5 +1,4 @@
-# Technologies Used in My Project
-
+# Technologies Used in Scheduler
 I used the [T3 stack](https://create.t3.gg/) to develop my project, as I was working alone and speed was a priority. The T3 stack is a full-stack, typesafe web application framework that emphasizes typesafety to improve productivity and reduce bugs.
 
 According to the T3 documentation: 
