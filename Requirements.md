@@ -1,3 +1,7 @@
+## Priority of requirements
+- Features that are essential to the working of the project (these features are currently implemented) are given a high priority.
+- Features that are not essential to the working of the project but still could improve the user experience are given a medium priority.
+
 | Requirement                                                               | Priority  |   |   |   |
 |------------------------------------------------------------------------------------------------------------------------|---|---|---|---|
 |  The system must allow guests to create a business.                                                                  | High  |   |   |   |
@@ -27,3 +31,4 @@
 | The system must allow managers to select a theme.                                                                    | High  |   |   |   |
 | The system must send emails to employees after creating their schedules.                                           | Medium  |   |   |   |
 | The system must offer multiple algorithms for creating the schedule.                                               | Medium  |   |   |   |
+| The system must allow managers to create new managers.                                                             | Medium  |   |   |   |
