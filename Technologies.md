@@ -17,3 +17,6 @@ The technologies I used in my project, in order of importance, are:
 7. tRPC
 8. AWS S3 for image storage
 9. Vercel for deployment
+10. Jest
+
+Jest was used to test helper functions used in the schedule-creating algorithm.
