@@ -10,4 +10,8 @@ Due to time constraints, I was able to implement only one algorithm where it max
 
 Ideally, managers should have titles (Women Manager, Department Manager etc.) and be able to control only their departments. Currently, all managers have full authorization.
 
+### Breaks
+
+The program should implement breaks after a determined limit (like 4 hours) instead of assigning 8 hours without any breaks.
+
  
